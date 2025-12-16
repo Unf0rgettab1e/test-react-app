@@ -1,0 +1,163 @@
+.app {
+  background: white;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.app-header h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.app-header p {
+  color: #666;
+  font-size: 14px;
+}
+
+.test-section {
+  margin-bottom: 40px;
+  padding: 20px;
+  background: #fafafa;
+  border-radius: 6px;
+}
+
+.test-section h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.icon-selector {
+  margin-bottom: 20px;
+}
+
+.icon-select {
+  margin-left: 10px;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.icon-display {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: white;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+}
+
+.test-icon {
+  width: 48px;
+  height: 48px;
+  color: #4a6192;
+}
+
+.test-icon-small {
+  width: 32px;
+  height: 32px;
+  color: #2563eb;
+}
+
+.icon-display code {
+  font-size: 14px;
+  color: #666;
+  background: #f5f5f5;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.icons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 20px;
+}
+
+.icon-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  background: white;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+}
+
+.icon-name {
+  font-size: 11px;
+  text-align: center;
+  word-break: break-word;
+}
+
+.variants-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.variant-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  background: white;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+}
+
+.size-small {
+  width: 24px;
+  height: 24px;
+}
+
+.size-medium {
+  width: 48px;
+  height: 48px;
+}
+
+.size-large {
+  width: 64px;
+  height: 64px;
+}
+
+.color-blue {
+  width: 48px;
+  height: 48px;
+  color: #2563eb;
+}
+
+.color-red {
+  width: 48px;
+  height: 48px;
+  color: #dc2626;
+}
+
+.color-green {
+  width: 48px;
+  height: 48px;
+  color: #16a34a;
+}
+
+.app-footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 2px solid #e0e0e0;
+  text-align: center;
+}
+
+.app-footer p {
+  color: #16a34a;
+  font-weight: 500;
+}
